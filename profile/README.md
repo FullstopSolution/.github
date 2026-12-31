@@ -4,7 +4,7 @@
 
 **Practical Software. Privacy by Design.**
 
-We build tools to edit PDFs, check device settings and verify files. Our browser utilities process your input on your device. You can run them from a local copy without an account.
+Fullstop Solution makes practical software for everyday tasks, from organizing PDFs to reviewing app permissions and checking downloads. Our browser utilities process your input on your device. You can run them from a local copy without an account.
 
 [Website](https://www.fullstopsolution.in) · [Apps](https://www.fullstopsolution.in/apps) · [Support](https://www.fullstopsolution.in/contact)
 
@@ -15,21 +15,39 @@ We build tools to edit PDFs, check device settings and verify files. Our browser
 - **[Privacy tools](https://github.com/FullstopSolution/fullstop-privacy-tools)** — Remove campaign parameters from a URL or generate a password in your browser.
 - **[Product guides](https://github.com/FullstopSolution/fullstop-documentation)** — Find PDF, device security and game guides, release notes and support for Fullstop Solution apps.
 
-## Apps
+[![fullstop-documentation checks](https://github.com/FullstopSolution/fullstop-documentation/actions/workflows/checks.yml/badge.svg)](https://github.com/FullstopSolution/fullstop-documentation/actions/workflows/checks.yml) [![fullstop-privacy-tools checks](https://github.com/FullstopSolution/fullstop-privacy-tools/actions/workflows/checks.yml/badge.svg)](https://github.com/FullstopSolution/fullstop-privacy-tools/actions/workflows/checks.yml) [![fullstop-qr-generator checks](https://github.com/FullstopSolution/fullstop-qr-generator/actions/workflows/checks.yml/badge.svg)](https://github.com/FullstopSolution/fullstop-qr-generator/actions/workflows/checks.yml) [![fullstop-sha256-calculator checks](https://github.com/FullstopSolution/fullstop-sha256-calculator/actions/workflows/checks.yml/badge.svg)](https://github.com/FullstopSolution/fullstop-sha256-calculator/actions/workflows/checks.yml)
+
+## Apps by platform
+
+**Android** · [F Cleaner](https://www.fullstopsolution.in/f-cleaner) finds duplicate files and helps you review storage before deleting anything. **Awaiting Google Play approval.** [Safe cleanup guide](https://github.com/FullstopSolution/fullstop-documentation/blob/main/f-cleaner.md)
+
+[DroidSentinel](https://play.google.com/store/apps/details?id=com.fullstopsolution.droidsentinel) reviews Android app permissions. [Wildwake](https://play.google.com/store/apps/details?id=in.fullstopsolution.wildwake) is an offline creature RPG for Android.
+
+**Android and iOS/iPadOS**
 
 [![PDF Suite · ANDROID   /   iOS · Merge and organize PDFs offline.](https://raw.githubusercontent.com/FullstopSolution/.github/main/pdf-suite.webp)](https://www.fullstopsolution.in/pdf-suite)
 
 **Fullstop PDF Suite** · [Google Play](https://play.google.com/store/apps/details?id=com.fullstopsolution.pdfsuite) · [Apple App Store](https://apps.apple.com/in/app/fullstop-pdf-suite/id6848940628)
 
-[![MacSentinel · macOS · Review Mac security settings.](https://raw.githubusercontent.com/FullstopSolution/.github/main/macsentinel.webp)](https://www.fullstopsolution.in/macsentinel)
-
-**MacSentinel** · [Compare Mac editions](https://www.fullstopsolution.in/macsentinel)
+**iOS and iPadOS**
 
 [![Fullstop Sentinel · iOS   /   iPadOS · Check iPhone and iPad settings.](https://raw.githubusercontent.com/FullstopSolution/.github/main/fullstop-sentinel.webp)](https://www.fullstopsolution.in/fullstop-sentinel)
 
 **Fullstop Sentinel** · [Apple App Store](https://apps.apple.com/in/app/fullstop-sentinel/id6848962345)
 
-[DroidSentinel](https://play.google.com/store/apps/details?id=com.fullstopsolution.droidsentinel) reviews Android app permissions. [Wildwake](https://play.google.com/store/apps/details?id=in.fullstopsolution.wildwake) is an offline creature RPG for Android.
+[Wildwake for iPhone and iPad](https://www.fullstopsolution.in/wildwake) is awaiting review.
+
+**macOS**
+
+[![MacSentinel · macOS · Review Mac security settings.](https://raw.githubusercontent.com/FullstopSolution/.github/main/macsentinel.webp)](https://www.fullstopsolution.in/macsentinel)
+
+**MacSentinel** · [Compare Mac editions](https://www.fullstopsolution.in/macsentinel)
+
+## Privacy and contributions
+
+The downloadable utilities run locally. Opening a link or visiting a store contacts that service. Use synthetic files and sample URLs in bug reports.
+
+Start with the project’s CONTRIBUTING.md and run its checks before opening a pull request. For vulnerabilities, follow the affected repository’s SECURITY.md or [contact us privately](mailto:contact@fullstopsolution.in?subject=Security).
 
 ## Support and security
 
